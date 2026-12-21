@@ -1,4 +1,4 @@
-# Hi, I’m Markus 👋
+# Just some fun projects ...
 
 ## Berlin Matrix
 
